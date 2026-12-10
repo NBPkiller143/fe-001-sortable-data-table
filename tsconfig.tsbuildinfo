@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/sortabledatatable/sortabledatatable.test.tsx","./src/components/sortabledatatable/sortabledatatable.tsx","./src/components/sortabledatatable/index.ts","./src/components/sortabledatatable/sortutils.ts","./src/components/sortabledatatable/types.ts","./src/data/mockdatasets.tsx","./src/test/setup.ts"],"version":"5.9.3"}
